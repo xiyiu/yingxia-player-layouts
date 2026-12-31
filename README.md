@@ -44,3 +44,35 @@
 - 大按键：20 明晰・大按键
 
 说明：脚本为纯排版布局，无联网请求。按映匣公开源码排版规则模拟校验，未逐套真机实测；出现异常可在「播放器布局」里切回「标准」。
+
+## 整机皮肤 25 套（skins/）
+
+每套一个 ZIP，换发现/详情/播放页/播放器四页（玻璃翻页三页），需映匣 1.8.71 起。安装：映匣「点播源 → 资料库 → 布局」，贴 .zip 直链添加。
+
+| 编号 | 皮肤 | 直链 |
+|---|---|---|
+| 01 | 暗黑影院 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/cinema-noir-4p-1.0.zip |
+| 02 | 极简亮白 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/paper-white-4p-1.0.zip |
+| 03 | 3D 展厅 ★ | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/gallery-3d-4p-1.0.zip |
+| 04 | 霓虹赛博 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/neon-cyber-4p-1.0.zip |
+| 05 | 珊瑚活力 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/coral-pop-4p-1.0.zip |
+| 06 | 票根放映厅 ★ | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/ticket-stub-4p-1.0.zip |
+| 07 | 蓝标媒体台 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/media-blue-4p-1.0.zip |
+| 08 | 红绒剧场 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/velvet-stage-4p-1.0.zip |
+| 09 | 靛蓝牌堆 ★ | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/indigo-deck-4p-1.0.zip |
+| 10 | 终端绿屏 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/terminal-green-4p-1.0.zip |
+| 11 | 浮镜空间 ★ | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/air-glass-4p-1.0.zip |
+| 12 | 薄荷抽屉 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/spring-mint-4p-1.0.zip |
+| 13 | 玫瑰拇指 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/thumb-rose-4p-1.0.zip |
+| 14 | 枯山水 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/zen-sand-4p-1.0.zip |
+| 15 | 对白气泡 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/talk-yellow-4p-1.0.zip |
+| 16 | 掌机卡带 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/pocket-game-4p-1.0.zip |
+| 17 | 夜航 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/night-flight-4p-1.0.zip |
+| 18 | 潮汐水位 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/tide-aqua-4p-1.0.zip |
+| 19 | 左右换手 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/mirror-lime-4p-1.0.zip |
+| 20 | 新闻直播台 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/news-live-4p-1.0.zip |
+| 21 | 明晰大字 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/large-clear-4p-1.0.zip |
+| 22 | 胶片盒 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/film-strip-4p-1.0.zip |
+| 23 | 信号橙 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/signal-orange-4p-1.0.zip |
+| 24 | 水墨宣纸 | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/ink-paper-4p-1.0.zip |
+| 25 | 玻璃翻页 ★（3页） | https://cdn.jsdelivr.net/gh/xiyiu/yingxia-player-layouts@main/skins/glass-gallery-3p-1.0.zip |
